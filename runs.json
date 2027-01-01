@@ -1,34 +1,5 @@
 [
   {
-    "startedAt": "2026-12-20T07:45:24.000Z",
-    "finishedAt": "2026-12-20T07:45:26.416Z",
-    "checked": 2,
-    "outcomes": [
-      {
-        "watchId": "arapaho-roosevelt-pawnee",
-        "status": "NO_MATCH",
-        "truncated": {
-          "requested": 31,
-          "kept": 20
-        }
-      },
-      {
-        "watchId": "white-river-national-forest",
-        "status": "NO_MATCH",
-        "truncated": {
-          "requested": 33,
-          "kept": 20
-        }
-      }
-    ],
-    "newMatches": [],
-    "failed": [],
-    "noMatch": [
-      "arapaho-roosevelt-pawnee",
-      "white-river-national-forest"
-    ]
-  },
-  {
     "startedAt": "2026-12-20T13:47:59.201Z",
     "finishedAt": "2026-12-20T13:48:02.780Z",
     "checked": 2,
@@ -1423,6 +1394,247 @@
   {
     "startedAt": "2027-01-01T02:43:34.291Z",
     "finishedAt": "2027-01-01T02:43:35.347Z",
+    "checked": 2,
+    "outcomes": [
+      {
+        "watchId": "arapaho-roosevelt-pawnee",
+        "status": "FAILED",
+        "reason": "all 20 campgrounds failed; first: HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/10386586/month?start_date=2026-09-01T00%3A00%3A00.000Z",
+        "truncated": {
+          "requested": 31,
+          "kept": 20
+        },
+        "facilityFailures": [
+          {
+            "facilityId": 10386586,
+            "facilityName": "Rainbow Lakes Campground",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/10386586/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 10415048,
+            "facilityName": "Sleeping Elephant Campground",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/10415048/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 10415064,
+            "facilityName": "Sunset Point Campground",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/10415064/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 10414806,
+            "facilityName": "Big South Campground",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/10414806/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 10415018,
+            "facilityName": "Kelly Flats Campground",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/10415018/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 10414950,
+            "facilityName": "Tunnel Campground",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/10414950/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 10414939,
+            "facilityName": "Tom Bennett Campground",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/10414939/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 10414883,
+            "facilityName": "North Fork Poudre Campground",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/10414883/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 10414836,
+            "facilityName": "Dutch George Campground",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/10414836/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 231858,
+            "facilityName": "PICKLE GULCH",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/231858/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 232306,
+            "facilityName": "GUANELLA PASS",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/232306/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 232368,
+            "facilityName": "PEACEFUL VALLEY",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/232368/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 232381,
+            "facilityName": "COLUMBINE CAMPGROUND",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/232381/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 231860,
+            "facilityName": "ARAPAHO BAY",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/231860/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 233137,
+            "facilityName": "BELLAIRE LAKE CAMPGROUND",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/233137/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 10414797,
+            "facilityName": "Big Bend Campground",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/10414797/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 10386556,
+            "facilityName": "Meeker Park Overflow Campground",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/10386556/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 231852,
+            "facilityName": "MOUNTAIN PARK",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/231852/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 233941,
+            "facilityName": "WILLOW CREEK GROUP",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/233941/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 10317342,
+            "facilityName": "Buckhorn Ranger Station",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/10317342/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          }
+        ]
+      },
+      {
+        "watchId": "white-river-national-forest",
+        "status": "FAILED",
+        "reason": "all 20 campgrounds failed; first: HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/232160/month?start_date=2026-09-01T00%3A00%3A00.000Z",
+        "truncated": {
+          "requested": 33,
+          "kept": 20
+        },
+        "facilityFailures": [
+          {
+            "facilityId": 232160,
+            "facilityName": "MOLLIE B_WHITE RIVER",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/232160/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 232224,
+            "facilityName": "WINDY POINT GROUP (CO)",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/232224/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 232158,
+            "facilityName": "Bogan Flats Campground and Group",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/232158/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 10125059,
+            "facilityName": "Prairie Point Campground (CO)",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/10125059/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 10122709,
+            "facilityName": "Cow Creek North (CO)",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/10122709/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 10362420,
+            "facilityName": "Himes Peak Campground",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/10362420/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 10352163,
+            "facilityName": "Horse Thief ",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/10352163/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 234775,
+            "facilityName": "RUEDI MARINA CAMPGROUND",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/234775/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 234794,
+            "facilityName": "GORE CREEK CAMPGROUND",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/234794/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 253680,
+            "facilityName": "Marvine Campground",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/253680/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 234795,
+            "facilityName": "SHEPHERDS RIM CAMPGROUND",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/234795/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 233123,
+            "facilityName": "Maroon Bells Amphitheatre",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/233123/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 232357,
+            "facilityName": "North Fork (CO)",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/232357/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 10362454,
+            "facilityName": "South Fork (White River, CO)",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/10362454/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 10122661,
+            "facilityName": "Blue River Campground (CO)",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/10122661/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 234757,
+            "facilityName": "DEARHAMER CAMPGROUND",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/234757/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 10122789,
+            "facilityName": "Elliott Creek Campground (CO)",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/10122789/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 233851,
+            "facilityName": "TIGIWON COMMUNITY HOUSE",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/233851/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 232364,
+            "facilityName": "LOWRY CAMPGROUND",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/232364/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          },
+          {
+            "facilityId": 232274,
+            "facilityName": "CAMP HALE MEMORIAL",
+            "reason": "HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/232274/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+          }
+        ]
+      }
+    ],
+    "newMatches": [],
+    "failed": [
+      {
+        "watchId": "arapaho-roosevelt-pawnee",
+        "reason": "all 20 campgrounds failed; first: HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/10386586/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+      },
+      {
+        "watchId": "white-river-national-forest",
+        "reason": "all 20 campgrounds failed; first: HTTP 400 from https://www.recreation.gov/api/camps/availability/campground/232160/month?start_date=2026-09-01T00%3A00%3A00.000Z"
+      }
+    ],
+    "noMatch": []
+  },
+  {
+    "startedAt": "2027-01-01T10:14:12.612Z",
+    "finishedAt": "2027-01-01T10:14:14.598Z",
     "checked": 2,
     "outcomes": [
       {
